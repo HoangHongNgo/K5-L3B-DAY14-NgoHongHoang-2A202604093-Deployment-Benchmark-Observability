@@ -109,6 +109,13 @@ KNOWLEDGE_BASE: list[tuple[list[str], str]] = [
     (["log", "logging", "json"],
      "Structured logging ghi log dạng JSON với các field cố định (timestamp, level, request_id, trace_id) "
      "để dễ tìm kiếm, lọc và liên kết với trace."),
+    (["jwt", "api key"],
+     "JWT là token tự chứa thông tin (user, role) và có chữ ký số nên server verify được mà không cần "
+     "tra database; token có thời gian hết hạn (exp). API key là chuỗi bí mật tĩnh, không tự hết hạn "
+     "và phải rotate thủ công."),
+    (["hpa", "kubernetes"],
+     "Kubernetes HPA (Horizontal Pod Autoscaler) scale số pod dựa trên CPU và memory utilization; "
+     "ngoài ra có thể dùng custom metrics như requests per second hoặc độ dài queue."),
     (["cloud run", "serverless", "railway", "render"],
      "Cloud Run, Railway, Render là nền tảng chạy container managed: tự scale, tự cấp HTTPS, "
      "bạn chỉ cần cung cấp image và biến môi trường."),
