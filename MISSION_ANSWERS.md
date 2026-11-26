@@ -86,7 +86,7 @@
 - Platform thực tế: **Render** (Blueprint `06-lab-complete/render.yaml`, Docker + Redis), không dùng Railway. Cấu hình Railway vẫn có sẵn ở `06-lab-complete/railway.toml`.
 - URL: https://ai-agent-pfnt.onrender.com
 - Kết quả test URL public: `/health` 200, `/ready` 200, `/ask` không key 401, có key 200, 12 request liên tiếp → `200 ×9, 429 ×3` (chi tiết trong [DEPLOYMENT.md](DEPLOYMENT.md)).
-- Screenshot: _cần bổ sung_ vào `screenshots/` (dashboard.png, running.png, test.png).
+- Screenshot: [dashboard](screenshots/dashboard.png), [running](screenshots/running.png), [test](screenshots/test.png).
 
 ### Exercise 3.2: So sánh `render.yaml` và `railway.toml` (đọc từ `03-cloud-deployment/`)
 

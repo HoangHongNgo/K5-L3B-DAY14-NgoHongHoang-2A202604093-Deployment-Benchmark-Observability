@@ -54,6 +54,6 @@ curl -X POST https://ai-agent-pfnt.onrender.com/ask \
 - `ENVIRONMENT=production`
 
 ## Screenshots
-- [Deployment dashboard](screenshots/dashboard.png) — _cần tự chụp từ Render dashboard_
-- [Service running](screenshots/running.png) — _cần tự chụp_
-- [Test results](screenshots/test.png) — _cần tự chụp_
+- [Deployment dashboard](screenshots/dashboard.png) — trang dịch vụ `ai-agent` trên Render: trạng thái Live, 3 lần deploy thành công
+- [Service running](screenshots/running.png) — trang `/docs` của service public (`/health`, `/ready`, `/ask`)
+- [Test results](screenshots/test.png) — output các lệnh curl thật (key đã ẩn); ảnh được dựng lại từ output, không phải chụp cửa sổ terminal
