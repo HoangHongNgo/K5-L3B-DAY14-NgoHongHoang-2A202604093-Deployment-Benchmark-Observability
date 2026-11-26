@@ -83,8 +83,10 @@
 
 ### Exercise 3.1: Railway deployment
 
-- URL: **chưa deploy** — việc deploy cần đăng nhập tài khoản Railway/Render của chủ repo (`railway login`), nên mình chưa thực hiện. Cấu hình sẵn sàng deploy nằm ở `06-lab-complete/railway.toml` và `06-lab-complete/render.yaml`.
-- Screenshot: _chưa có_ (sẽ thêm vào `screenshots/` sau khi deploy).
+- Platform thực tế: **Render** (Blueprint `06-lab-complete/render.yaml`, Docker + Redis), không dùng Railway. Cấu hình Railway vẫn có sẵn ở `06-lab-complete/railway.toml`.
+- URL: https://ai-agent-pfnt.onrender.com
+- Kết quả test URL public: `/health` 200, `/ready` 200, `/ask` không key 401, có key 200, 12 request liên tiếp → `200 ×9, 429 ×3` (chi tiết trong [DEPLOYMENT.md](DEPLOYMENT.md)).
+- Screenshot: _cần bổ sung_ vào `screenshots/` (dashboard.png, running.png, test.png).
 
 ### Exercise 3.2: So sánh `render.yaml` và `railway.toml` (đọc từ `03-cloud-deployment/`)
 
